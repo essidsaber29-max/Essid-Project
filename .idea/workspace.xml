@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="eedf3eb4-c9bf-4454-81ff-46365d21fac9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.dockerignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/ProjetDevops.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/tn/jobgate/rh/achat/services/FactureServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/tn/jobgate/rh/achat/services/FournisseurServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/tn/jobgate/rh/achat/services/ProduitServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/tn/jobgate/rh/achat/services/StockServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/supervisord.conf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/achat-1.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/achat-1.0.jar.original" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/AchatApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/CategorieProduitController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/FactureRestController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/FournisseurRestController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/OperateurController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/ProduitRestController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/ReglementRestController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/SecteurActiviteController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/controllers/StockRestController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/CategorieFournisseur.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/CategorieProduit.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/DetailFacture.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/DetailFournisseur.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/Facture.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/Fournisseur.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/Operateur.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/Produit.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/Reglement.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/SecteurActivite.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/entities/Stock.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/CategorieProduitRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/DetailFactureRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/DetailFournisseurRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/FactureRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/FournisseurRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/OperateurRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/ProduitRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/ReglementRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/SecteurActiviteRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/repositories/StockRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/CategorieProduitServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/FactureServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/FournisseurServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/ICategorieProduitService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/IFactureService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/IFournisseurService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/IOperateurService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/IProduitService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/IReglementService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/ISecteurActiviteService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/IStockService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/OperateurServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/ProduitServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/ReglementServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/SecteurActiviteServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/services/StockServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/tn/jobgate/rh/achat/util/SpringFoxSwaggerConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/jacoco.exec" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-archiver/pom.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/branchfc.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/branchnc.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/branchpc.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/bundle.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/class.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/down.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/greenbar.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/group.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/method.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/package.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/prettify.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/prettify.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/redbar.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/report.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/report.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/session.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/sort.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/sort.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/source.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-resources/up.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco-sessions.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/jacoco.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/CategorieProduitController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/CategorieProduitController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/FactureRestController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/FactureRestController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/FournisseurRestController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/FournisseurRestController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/OperateurController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/OperateurController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/ProduitRestController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/ProduitRestController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/ReglementRestController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/ReglementRestController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/SecteurActiviteController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/SecteurActiviteController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/StockRestController.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/StockRestController.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.controllers/index.source.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/CategorieFournisseur.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/CategorieFournisseur.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/CategorieProduit.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/CategorieProduit.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/DetailFacture.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/DetailFacture.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/DetailFournisseur.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/DetailFournisseur.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Facture.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Facture.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Fournisseur.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Fournisseur.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Operateur.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Operateur.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Produit.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Produit.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Reglement.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Reglement.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/SecteurActivite.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/SecteurActivite.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Stock.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/Stock.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.entities/index.source.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/CategorieProduitServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/CategorieProduitServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/FactureServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/FactureServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/FournisseurServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/FournisseurServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/OperateurServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/OperateurServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/ProduitServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/ProduitServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/ReglementServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/ReglementServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/SecteurActiviteServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/SecteurActiviteServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/StockServiceImpl.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/StockServiceImpl.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.services/index.source.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.util/SpringFoxSwaggerConfig.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.util/SpringFoxSwaggerConfig.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.util/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat.util/index.source.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat/AchatApplication.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat/AchatApplication.java.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/jacoco/tn.jobgate.rh.achat/index.source.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-tn.jobgate.rh.achat.CategorieProduitControllerTest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/tn.jobgate.rh.achat.CategorieProduitControllerTest.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/tn/jobgate/rh/achat/CategorieProduitControllerTest.class" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3OAD7nSRWCvx0Wxu5ADLXBxgwLM" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/HP/Desktop/devops-formation",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.33813.120" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.33813.120" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eedf3eb4-c9bf-4454-81ff-46365d21fac9" name="Changes" comment="" />
+      <created>1798577314380</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798577314380</updated>
+      <workItem from="1798577315477" duration="805000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
